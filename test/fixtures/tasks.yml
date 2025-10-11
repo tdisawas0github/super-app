@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  title: MyString
+  description: MyText
+  completed: false
+  due_date: 2025-10-11
+  priority: MyString
+  position: 1
+
+two:
+  user: two
+  title: MyString
+  description: MyText
+  completed: false
+  due_date: 2025-10-11
+  priority: MyString
+  position: 1

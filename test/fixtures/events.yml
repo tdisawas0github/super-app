@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  title: MyString
+  description: MyText
+  start_time: 2025-10-11 21:21:15
+  end_time: 2025-10-11 21:21:15
+  location: MyString
+  color: MyString
+  all_day: false
+
+two:
+  user: two
+  title: MyString
+  description: MyText
+  start_time: 2025-10-11 21:21:15
+  end_time: 2025-10-11 21:21:15
+  location: MyString
+  color: MyString
+  all_day: false
